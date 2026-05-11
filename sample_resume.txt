@@ -1,0 +1,13 @@
+Bipasha Ghosh
+
+Skills:
+Python
+Java
+DBMS
+HTML
+CSS
+OOPS
+Data Structures
+
+Projects:
+Voice Assistant using Python
